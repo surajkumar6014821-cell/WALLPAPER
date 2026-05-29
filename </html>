@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Premium Wallpapers</title>
+    <!-- Font Awesome for Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Glassmorphism Navbar -->
+    <nav>
+        <div class="logo">Wallpaper<span>Pro</span></div>
+        <div class="filters">
+            <button class="filter-btn active" data-filter="all">All</button>
+            <button class="filter-btn" data-filter="mobile">📱 Mobile</button>
+            <button class="filter-btn" data-filter="desktop">💻 Desktop</button>
+        </div>
+    </nav>
+
+    <!-- Wallpaper Gallery -->
+    <main>
+        <div class="gallery" id="gallery">
+            <!-- JavaScript se wallpapers yahan aayenge -->
+        </div>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>
